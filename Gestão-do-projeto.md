@@ -162,13 +162,13 @@ Como o projeto já foi concluído e todas as sprints foram devidamente encerrada
 
 Este relatório comprova o rastreamento do escopo e evidencia que as histórias de usuário foram devidamente quebradas em atividades menores (subtasks) e concluídas ao longo do ciclo de desenvolvimento:
 
-<img width="1635" height="861" alt="image" src="https://github.com/user-attachments/assets/d573a728-5e90-40de-81a4-c17afc5da8f4" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/d573a728-5e90-40de-81a4-c17afc5da8f4" />
 
-<img width="1634" height="869" alt="image" src="https://github.com/user-attachments/assets/af6ff4d7-d4fd-4a90-8a77-22d575a07d0c" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/af6ff4d7-d4fd-4a90-8a77-22d575a07d0c" />
 
-<img width="1631" height="872" alt="image" src="https://github.com/user-attachments/assets/4c58b1a1-d25d-44f3-a849-5811804d5fb3" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/4c58b1a1-d25d-44f3-a849-5811804d5fb3" />
 
-<img width="1615" height="567" alt="image" src="https://github.com/user-attachments/assets/4be70554-932d-41cf-82d6-7116f9297804" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/4be70554-932d-41cf-82d6-7116f9297804" />
 
 
 
