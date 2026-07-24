@@ -111,3 +111,5 @@ Ambos consomem o mesmo projeto **Supabase** (PostgreSQL + Auth + Storage), com i
 <sub>FreteAgro • Projeto acadêmico de Engenharia de Software • Documentação viva mantida nesta Wiki</sub>
 </div>
 
+<img width="1495" height="856" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/a19c83fa-9338-45ce-ab66-e2c112165023" />
+
