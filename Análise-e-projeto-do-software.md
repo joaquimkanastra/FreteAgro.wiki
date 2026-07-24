@@ -238,21 +238,11 @@ sequenceDiagram
 
 ---
 
-## 3. Sketches
-
-> 🔧 **(Opcional)** Se o grupo desenhou wireframes/sketches antes de implementar (ex.: fluxo da viagem no mobile ou layout do dashboard), insira as imagens aqui e descreva **em que momento** foram necessárias.
->
-> Exemplo de descrição: *"O sketch do fluxo de trechos (vazio → carregado → vazio) foi desenhado durante a fase `/plan` do mobile, quando percebemos que 'km inicial/final' simples não capturava a média de consumo por trecho. O sketch guiou a modelagem de `TrechoKm`."*
-
-O design system compartilhado (**Rayna UI v1.0**), documentado em `design-system/DESIGN_SYSTEM.md`, funcionou como *design tokens* de referência (paleta dark, tipografia Inter, raios de borda), garantindo consistência visual entre web e mobile sem redesenhar componentes.
-
----
-
-## 4. Propriedades de Projeto
+## 3. Propriedades de Projeto
 
 Esta seção discute propriedades de projeto adotadas, com trechos de código reais do sistema.
 
-### 4.1 Fonte única de verdade para dinheiro (aritmética em centavos)
+### 3.1 Fonte única de verdade para dinheiro (aritmética em centavos)
 
 **Propriedade:** todo valor monetário é um **inteiro em centavos**; a conversão para reais acontece **num único lugar** (camada de exibição). Isso elimina erros de ponto flutuante em dinheiro.
 
@@ -279,7 +269,7 @@ export function formatMoeda(centavos: number): string {
 
 **Benefício:** o critério de sucesso SC-002 ("cálculo 100% preciso") é atendido por construção — não há arredondamento espalhado pelo código.
 
-### 4.2 Reuso / DRY via pacote compartilhado
+### 3.2 Reuso / DRY via pacote compartilhado
 
 **Propriedade:** a regra financeira **não é duplicada**. `calcularAcerto` vive em `packages/shared` e é importada por web e mobile:
 
@@ -290,7 +280,7 @@ import { calcularComissao, calcularSaldoFinal } from '@fretagro/types'
 
 **Benefício:** uma mudança na fórmula do acerto se propaga automaticamente para as duas plataformas.
 
-### 4.3 Separação de responsabilidades por camadas
+### 3.3 Separação de responsabilidades por camadas
 
 **Propriedade:** cada arquivo declara sua camada e proíbe importações "de cima". Exemplo real no cabeçalho da lógica financeira:
 
@@ -301,7 +291,7 @@ import { calcularComissao, calcularSaldoFinal } from '@fretagro/types'
 
 **Benefício:** a lógica de negócio é **testável isoladamente** (Vitest/Jest em `lib/`), sem montar UI. Ver [Testes e Qualidade](Testes-e-Qualidade).
 
-### 4.4 Offline-first: persistência antes da rede
+### 3.4 Offline-first: persistência antes da rede
 
 **Propriedade:** no mobile, **toda mutação persiste em MMKV antes** de qualquer chamada de rede, e enfileira a operação para sincronização posterior. A rede é sempre tratada como **opcional**.
 
@@ -313,7 +303,7 @@ Ação do motorista → viagemStore (mutação) → queueStorage.enqueue()
 
 **Benefício:** SC-002 mobile ("zero dependência de rede para ações de campo") é garantido; nenhum dado se perde em área sem sinal.
 
-### 4.5 Segurança por padrão (multi-tenant + segredos)
+### 3.5 Segurança por padrão (multi-tenant + segredos)
 
 **Propriedades:**
 - Isolamento entre frotas garantido no banco por **Row-Level Security** (`USING (frota_id = current_setting('app.current_frota_id'))`), reforçado por guards em `lib/` (defesa em profundidade).
