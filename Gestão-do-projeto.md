@@ -75,7 +75,7 @@ Essa abordagem trouxe **rastreabilidade total**: cada tarefa em `tasks.md` refer
 | **Sprint 3** | 11/07 – 18/07 | Núcleo de funcionalidades, acerto financeiro, gestão de frota e integrações. |
 | **Sprint 4** | 20/07 – 23/07 | Finalização, polimento, testes finais e fechamento do ciclo de desenvolvimento. |
 
-<img width="1663" height="873" alt="image" src="https://github.com/user-attachments/assets/6404cf07-3c1d-46a9-97e9-3c92bb8c286a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6404cf07-3c1d-46a9-97e9-3c92bb8c286a" />
 
 
 ---
@@ -96,13 +96,13 @@ Essa abordagem trouxe **rastreabilidade total**: cada tarefa em `tasks.md` refer
 
 Abaixo apresentamos os burndown charts extraídos do Jira, referentes a cada uma das 4 sprints executadas no projeto.
 
-<img width="1631" height="865" alt="image" src="https://github.com/user-attachments/assets/2a780ddb-0030-404f-bb03-a71694ea5883" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2a780ddb-0030-404f-bb03-a71694ea5883" />
 
-<img width="1635" height="867" alt="image" src="https://github.com/user-attachments/assets/ce92d1fc-a028-4bd7-a4be-f2a3de2d6c66" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ce92d1fc-a028-4bd7-a4be-f2a3de2d6c66" />
 
-<img width="1630" height="868" alt="image" src="https://github.com/user-attachments/assets/c5704fc1-1217-4f84-ab28-2266c2dd16d9" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/c5704fc1-1217-4f84-ab28-2266c2dd16d9" />
 
-<img width="1631" height="866" alt="image" src="https://github.com/user-attachments/assets/2c7e64bc-d2d9-463a-8924-89b5a6e3197d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2c7e64bc-d2d9-463a-8924-89b5a6e3197d" />
 
 > **Nota:** Os burndown charts gerados pelo Jira apresentaram inconsistências visuais (linhas retas no eixo zero ou picos isolados) pois as tarefas foram migradas de status e vinculadas retroativamente, muitas vezes fora da janela exata de início/fim registrada formalmente na ferramenta. No entanto, o acompanhamento do progresso foi feito pela equipe e todas as tarefas planejadas para as sprints foram concluídas com sucesso.
 
