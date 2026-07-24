@@ -68,8 +68,8 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 ### Painel Web (`fretagro-web`) — Dono da frota
 
 <img width="800" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/6f2000de-c500-41e9-b97e-9d951d10b5c2" />
-<img width="800" height="858" alt="Screenshot 2026-07-24 at 18 54 56" src="https://github.com/user-attachments/assets/db2325f8-d0d2-40b6-a4ef-f706933e951c" />
-<img width="800" height="857" alt="Screenshot 2026-07-24 at 18 54 49" src="https://github.com/user-attachments/assets/0769ba6d-976e-4f30-8bc8-e2ad11552789" />
+<img width="800" alt="Screenshot 2026-07-24 at 18 54 56" src="https://github.com/user-attachments/assets/db2325f8-d0d2-40b6-a4ef-f706933e951c" />
+<img width="800" alt="Screenshot 2026-07-24 at 18 54 49" src="https://github.com/user-attachments/assets/0769ba6d-976e-4f30-8bc8-e2ad11552789" />
 
 
 ### Aplicativo Mobile (`fretagro-mobile`) — Motorista
