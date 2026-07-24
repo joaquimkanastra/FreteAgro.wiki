@@ -120,9 +120,10 @@ pnpm --filter @fretagro/types test
 
 ### Prints de cobertura
 
-<img width="600" alt="Screenshot 2026-07-24 at 19 27 59" src="https://github.com/user-attachments/assets/046fae16-1294-432c-9688-9503695408f5" />
+<img width="800" alt="Screenshot 2026-07-24 at 19 27 59" src="https://github.com/user-attachments/assets/046fae16-1294-432c-9688-9503695408f5" />
 
-`![Cobertura Web](img/coverage-web.png)`
+<img width="800" alt="Screenshot 2026-07-24 at 19 33 00" src="https://github.com/user-attachments/assets/3c402f48-040d-44d9-8ce5-f1ce9261ba11" />
+
 
 ---
 
