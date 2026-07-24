@@ -65,13 +65,11 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 
 ## 🖼️ Telas do sistema
 
-> 🔧 **Ação necessária:** substitua os blocos abaixo por prints reais das telas. No GitHub Wiki, faça upload das imagens (arraste para o editor) e ajuste os caminhos. Sugestão de organização em `wiki/img/`.
-
 ### Painel Web (`fretagro-web`) — Dono da frota
 
-| Tela | Print |
-|------|-------|
-| **Login / Cadastro** | ![alt](<img width="1495" height="856" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/a19c83fa-9338-45ce-ab66-e2c112165023" />) |
+
+**Login / Cadastro**  ![alt](<img width="1495" height="856" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/a19c83fa-9338-45ce-ab66-e2c112165023" />)
+
 | **Dashboard** (KPIs, gráficos, alertas) | `![Dashboard](img/web-dashboard.png)` |
 | **Gestão da Frota** (caminhões e motoristas) | `![Frota](img/web-frota.png)` |
 | **Registro de Fretes** | `![Fretes](img/web-fretes.png)` |
