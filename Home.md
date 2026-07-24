@@ -71,7 +71,7 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 
 | Tela | Print |
 |------|-------|
-| **Login / Cadastro** | ![alt](file:///Users/joaquim.cardoso/Desktop/Screenshot%202026-07-24%20at%2018.54.18.png) |
+| **Login / Cadastro** | ![alt](<img width="1495" height="856" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/6ed2519c-0fdf-49de-a09a-02e3e25c75a4" />) |
 | **Dashboard** (KPIs, gráficos, alertas) | `![Dashboard](img/web-dashboard.png)` |
 | **Gestão da Frota** (caminhões e motoristas) | `![Frota](img/web-frota.png)` |
 | **Registro de Fretes** | `![Fretes](img/web-fretes.png)` |
@@ -110,3 +110,4 @@ Ambos consomem o mesmo projeto **Supabase** (PostgreSQL + Auth + Storage), com i
 <div align="center">
 <sub>FreteAgro • Projeto acadêmico de Engenharia de Software • Documentação viva mantida nesta Wiki</sub>
 </div>
+
