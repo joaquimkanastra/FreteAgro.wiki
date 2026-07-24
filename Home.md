@@ -10,7 +10,6 @@ Painel web para o dono da frota + aplicativo mobile para o motorista de campo, c
 
 ---
 
-> 📌 **Sobre esta Wiki.** Enquanto o [`README.md`](https://github.com/) do repositório é o **guia técnico de execução** (como instalar, rodar e contribuir), esta Wiki é a **documentação de engenharia e de gestão do projeto**: motivação, requisitos, metodologia, arquitetura, testes, DevOps e lições aprendidas. Os dois documentos são complementares e têm propósitos diferentes.
 
 ## 🧭 Navegação
 
