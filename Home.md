@@ -74,6 +74,9 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 
 ### Aplicativo Mobile (`fretagro-mobile`) — Motorista
 
+<img width="340" alt="Screenshot 2026-07-24 at 19 14 06" src="https://github.com/user-attachments/assets/a09f2dd0-6bac-4280-a815-9d5e6721f573" />
+<img width="340" alt="Screenshot 2026-07-24 at 19 14 21" src="https://github.com/user-attachments/assets/798100c2-61f2-49fd-81b6-cc291d4447df" />
+<img width="340" alt="Screenshot 2026-07-24 at 19 14 23" src="https://github.com/user-attachments/assets/ffb82e27-4108-4990-8c06-bec12a1df9ec" />
 
 
 ---
