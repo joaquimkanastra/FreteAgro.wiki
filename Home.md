@@ -20,7 +20,6 @@ Painel web para o dono da frota + aplicativo mobile para o motorista de campo, c
 | **[Gestão do Projeto](Gestão-do-Projeto)** | Metodologia, papéis, números do projeto, backlog e burndown |
 | **[Análise e Projeto do Software](Análise-e-Projeto-do-Software)** | Arquitetura, componentes, diagramas e propriedades de projeto |
 | **[Testes e Qualidade](Testes-e-Qualidade)** | Estratégia de testes, ferramentas e cobertura |
-| **[DevOps](DevOps)** | Implantação, entrega contínua e práticas de CI/CD |
 | **[Conclusão](Conclusão)** | Lições aprendidas e dificuldades encontradas |
 
 ---
