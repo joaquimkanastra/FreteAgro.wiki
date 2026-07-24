@@ -89,9 +89,9 @@ As prioridades são numeradas por ordem de dependência e valor de negócio (P1 
 
 ### US-M1 — Ativação de Conta e Login `P1` 🎯 MVP
 
-> **Como** motorista, **quero** ativar minha conta pelo link de convite do WhatsApp e permanecer logado, **para** acessar o app rapidamente sem me registrar.
+> **Como** motorista, **quero** ativar minha conta pelas credenciais fornecidas e permanecer logado, **para** acessar o app rapidamente sem me registrar.
 
-**Critérios de aceite (resumo):** ativação por deep link com definição de senha; sessão persistente entre reinícios; nome da frota exibido na tela de login; erro em senha incorreta; logout no perfil; **sem auto-registro**.
+**Critérios de aceite (resumo):** ativação por credencias definidas pelo dono da frota; sessão persistente entre reinícios; nome da frota exibido na tela de login; erro em senha incorreta; logout no perfil; **sem auto-registro**.
 
 **Requisitos cobertos:** FR-001 a FR-004 (mobile).
 
