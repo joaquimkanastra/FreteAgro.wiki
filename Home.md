@@ -71,7 +71,7 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 
 | Tela | Print |
 |------|-------|
-| **Login / Cadastro** | `![Login](img/web-login.png)` |
+| **Login / Cadastro** | `![Login](<img width="1495" height="856" alt="Screenshot 2026-07-24 at 18 54 18" src="https://github.com/user-attachments/assets/d10a1e9a-9291-4b4d-8a13-17ad1c887b03" />)` |
 | **Dashboard** (KPIs, gráficos, alertas) | `![Dashboard](img/web-dashboard.png)` |
 | **Gestão da Frota** (caminhões e motoristas) | `![Frota](img/web-frota.png)` |
 | **Registro de Fretes** | `![Fretes](img/web-fretes.png)` |
