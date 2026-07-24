@@ -94,7 +94,6 @@ flowchart TB
 
 ## 4. Cobertura de Testes
 
-> 🔧 **Ação necessária:** os números da web devem ser gerados executando a cobertura (`pnpm --filter fretagro-web test --coverage`). Os números do mobile abaixo vêm do relatório real em `fretagro-mobile/coverage/`.
 
 ### 4.1 Mobile (relatório real — `fretagro-mobile/coverage/`)
 
@@ -119,11 +118,10 @@ pnpm --filter fretagro-mobile test --coverage
 pnpm --filter @fretagro/types test
 ```
 
-> **DICA:** o relatório HTML fica em `coverage/lcov-report/index.html`. Abra-o e faça um print para inserir nesta seção como evidência visual da cobertura por arquivo.
-
 ### 4.3 Placeholder para prints de cobertura
 
-`![Cobertura Mobile](img/coverage-mobile.png)`
+<img width="600" alt="Screenshot 2026-07-24 at 19 27 59" src="https://github.com/user-attachments/assets/046fae16-1294-432c-9688-9503695408f5" />
+
 `![Cobertura Web](img/coverage-web.png)`
 
 ---
