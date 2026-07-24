@@ -2,8 +2,6 @@
 
 Esta página descreve **como** o FreteAgro foi conduzido: metodologia, papéis da equipe, números do projeto, cerimônias, transbordos de tarefas e a comparação entre backlog inicial e final.
 
-> 🔧 **Ação necessária:** os campos marcados com `⟨preencher⟩` (nomes de integrantes, datas exatas de cerimônias, prints do Jira) devem ser ajustados com os dados reais do seu grupo antes de publicar. Todo o restante já está preenchido com base no histórico real do repositório e das especificações Spec-Kit.
-
 ---
 
 ## 1. Metodologia de Desenvolvimento
@@ -12,7 +10,7 @@ O projeto adotou uma metodologia **ágil, iterativa e incremental**, combinando 
 
 ### 1.1 Scrum adaptado
 
-- **Sprints** de duração fixa (2 semanas), cada uma entregando um incremento funcional e testável.
+- **Sprints** mais curtas e dinâmicas (duração de aproximadamente 1 semana).
 - **Backlog priorizado** por valor de negócio e dependência técnica (prioridades P1–P8 nas histórias).
 - **Definition of Done (DoD)** ancorada em *Quality Gates* objetivos (ver seção 6): zero erros de tipo, lint limpo, testes passando e história testável de forma independente.
 - Cada história foi desenhada para ser **entregue e testada de forma independente** (*Independent Test* explícito em cada user story).
@@ -39,31 +37,26 @@ Essa abordagem trouxe **rastreabilidade total**: cada tarefa em `tasks.md` refer
 
 ## 2. Papéis da Equipe
 
-> ⚠️ Ajuste os nomes conforme seu grupo. **Pelo menos um integrante exerce o papel de Product Owner (PO).**
-
 | Integrante | Papel principal | Responsabilidades |
 |-----------|-----------------|-------------------|
-| ⟨Nome 1⟩ | **Product Owner (PO)** | Dono do backlog e das prioridades; escreve/valida as histórias e critérios de aceite; representa o usuário (dono de frota / motorista); aprova o *Definition of Done*; conduz a *Sprint Review*. |
-| ⟨Nome 2⟩ | **Scrum Master / Tech Lead** | Facilita cerimônias; remove impedimentos; guardião da arquitetura em camadas e dos *Quality Gates*; revisa PRs. |
-| ⟨Nome 3⟩ | **Dev Frontend Web** | Implementação do painel `fretagro-web` (Next.js, Shadcn/UI, dashboards, relatórios). |
-| ⟨Nome 4⟩ | **Dev Mobile** | Implementação do app `fretagro-mobile` (Expo, offline-first, sincronização). |
-| ⟨Nome 5⟩ | **Dev Backend / Dados** | Modelagem Prisma, RLS, contratos de API, lógica financeira em `packages/shared`. |
-| ⟨Nome 6⟩ | **QA / DevOps** | Testes (Vitest, Playwright, Jest), cobertura, pipeline de build (Vercel, EAS). |
+| Joaquim Cardoso | **Product Owner (PO)** | Dono do backlog e das prioridades; escreve/valida as histórias e critérios de aceite; representa o usuário (dono de frota / motorista); aprova o *Definition of Done*; conduz a *Sprint Review*. |
+| Humberto Pimenta | **Scrum Master / Tech Lead** | Facilita cerimônias; remove impedimentos; guardião da arquitetura em camadas e dos *Quality Gates*; revisa PRs. |
+| Gabriel Peixoto | **Dev Frontend Web** | Implementação do painel `fretagro-web` (Next.js, Shadcn/UI, dashboards, relatórios). |
+| Arthur Flávio | **Dev Mobile** | Implementação do app `fretagro-mobile` (Expo, offline-first, sincronização). |
+| Lucas França | **Dev Backend / Dados** | Modelagem Prisma, RLS, contratos de API, lógica financeira em `packages/shared`. |
+| Gabriel Peixoto | **QA / DevOps** | Testes (Vitest, Playwright, Jest), cobertura, pipeline de build (Vercel, EAS). |
 
-> 💡 Em grupos menores, um integrante acumula papéis. Registre aqui a distribuição real. O importante é que o papel de **PO** esteja claramente atribuído a **um** integrante.
 
 ---
 
 ## 3. Números do Projeto (descrição quantitativa)
 
-> Os números abaixo derivam do histórico real do repositório e dos artefatos Spec-Kit. Ajuste datas de cerimônias conforme os registros do seu grupo/Jira.
-
 | Métrica | Valor |
 |---------|-------|
 | **Kick-off** | 08/06/2026 (criação da spec `001` + *Initial commit*) |
-| **Encerramento (v1)** | 20/07/2026 (último commit da entrega) |
-| **Duração total** | ~6 semanas |
-| **Total de Sprints** | 3 sprints de 2 semanas |
+| **Encerramento (v1)** | 23/07/2026 (Fim da Sprint 4) |
+| **Duração das Sprints** | ~1 semana |
+| **Total de Sprints** | 4 sprints documentadas no Jira |
 | **Features especificadas (Spec-Kit)** | 2 (`001-frete-agro-saas`, `002-fretagro-mobile`) |
 | **Histórias de usuário** | 15 (7 web + 8 mobile) |
 | **Requisitos funcionais** | 41 (web) + 36 (mobile) |
@@ -75,65 +68,43 @@ Essa abordagem trouxe **rastreabilidade total**: cada tarefa em `tasks.md` refer
 
 ### 3.1 Cronograma de Sprints
 
-| Sprint | Período | Objetivo (incremento) | Entregas |
-|--------|---------|-----------------------|----------|
-| **Sprint 0 — Fundação** | 08/06 – 21/06 | Setup do monorepo, design system, especificações Spec-Kit, esquema Prisma + RLS, auth e onboarding | US-W1 (P1), infraestrutura compartilhada |
-| **Sprint 1 — Núcleo Web** | 22/06 – 05/07 | Gestão de frota, fretes, **acerto financeiro**, caixa e dashboard | US-W2 a US-W6 |
-| **Sprint 2 — Mobile + Sync** | 06/07 – 20/07 | App do motorista completo, offline-first, sincronização e polimento | US-W7, US-M1 a US-M8 |
+| Sprint | Período | Objetivo (incremento) |
+|--------|---------|-----------------------|
+| **Sprint 1** | Junho – 01/07 | Setup de fundação, repositório e infraestrutura compartilhada. |
+| **Sprint 2** | 02/07 – 08/07 | Estruturação de acesso e login, iniciação de viagem e encerramento de viagem. |
+| **Sprint 3** | 11/07 – 18/07 | Núcleo de funcionalidades, acerto financeiro, gestão de frota e integrações. |
+| **Sprint 4** | 20/07 – 23/07 | Finalização, polimento, testes finais e fechamento do ciclo de desenvolvimento. |
 
-> 🔧 Substitua por um **Gantt/roadmap exportado do Jira** para enriquecer a seção.
+<img width="1663" height="873" alt="image" src="https://github.com/user-attachments/assets/6404cf07-3c1d-46a9-97e9-3c92bb8c286a" />
 
-```mermaid
-gantt
-    title Roadmap FreteAgro (v1)
-    dateFormat  YYYY-MM-DD
-    axisFormat  %d/%m
-    section Fundação
-    Setup + Specs + Auth        :done, s0, 2026-06-08, 2026-06-21
-    section Núcleo Web
-    Frota, Fretes, Acerto, Caixa, Dashboard :done, s1, 2026-06-22, 2026-07-05
-    section Mobile + Sync
-    App do motorista + offline-first        :done, s2, 2026-07-06, 2026-07-20
-```
 
 ---
 
 ## 4. Cerimônias
 
-| Cerimônia | Frequência | Objetivo |
-|-----------|-----------|----------|
-| **Sprint Planning** | Início de cada sprint | Selecionar histórias do backlog priorizado e quebrar em tarefas (`tasks.md`). |
-| **Daily Standup** | Diária (assíncrona) | Sincronizar progresso e impedimentos. |
-| **Sprint Review** | Fim de cada sprint | Demonstrar o incremento ao PO; validar critérios de aceite. |
-| **Sprint Retrospective** | Fim de cada sprint | Discutir o que manter/melhorar no processo. |
-| **Backlog Refinement** | Contínuo | Refinar histórias futuras via `/clarify` e `/analyze` do Spec-Kit. |
-
-> 🔧 Registre datas e participantes reais de cada cerimônia (exporte do Jira, se aplicável).
+| Cerimônia | Frequência | Participantes | Objetivo |
+|-----------|-----------|---------------|----------|
+| **Sprint Planning** | Início de cada sprint | Toda a equipe | Selecionar histórias do backlog priorizado e quebrar em tarefas (`tasks.md`). |
+| **Daily Standup** | Diária (assíncrona) | Toda a equipe | Sincronizar progresso e impedimentos. |
+| **Sprint Review** | Fim de cada sprint | Toda a equipe (guiado pelo PO) | Demonstrar o incremento ao PO; validar critérios de aceite. |
+| **Sprint Retrospective** | Fim de cada sprint | Toda a equipe | Discutir o que manter/melhorar no processo. |
+| **Backlog Refinement** | Contínuo | PO e Tech Lead | Refinar histórias futuras via `/clarify` e `/analyze` do Spec-Kit. |
 
 ---
 
 ## 5. Gráfico Burndown
 
-> 🔧 **Ação necessária:** insira aqui os **gráficos burndown exportados do Jira** (um por sprint). Abaixo, um burndown ilustrativo baseado nas 169 tarefas concluídas ao longo de 3 sprints — substitua pelo real.
+Abaixo apresentamos os burndown charts extraídos do Jira, referentes a cada uma das 4 sprints executadas no projeto.
 
-**Burndown do projeto (tarefas restantes por sprint):**
+<img width="1631" height="865" alt="image" src="https://github.com/user-attachments/assets/2a780ddb-0030-404f-bb03-a71694ea5883" />
 
-```mermaid
-xychart-beta
-    title "Burndown — Tarefas Restantes (169 no total)"
-    x-axis ["Início S0", "Fim S0", "Fim S1", "Fim S2"]
-    y-axis "Tarefas restantes" 0 --> 169
-    line [169, 120, 55, 0]
-```
+<img width="1635" height="867" alt="image" src="https://github.com/user-attachments/assets/ce92d1fc-a028-4bd7-a4be-f2a3de2d6c66" />
 
-| Marco | Tarefas restantes | Concluídas na sprint |
-|-------|:----------------:|:--------------------:|
-| Início Sprint 0 | 169 | — |
-| Fim Sprint 0 | 120 | 49 (setup + fundação + US-W1) |
-| Fim Sprint 1 | 55 | 65 (núcleo web) |
-| Fim Sprint 2 | 0 | 55 (mobile + polimento) |
+<img width="1630" height="868" alt="image" src="https://github.com/user-attachments/assets/c5704fc1-1217-4f84-ab28-2266c2dd16d9" />
 
-> A linha real (do Jira) provavelmente terá degraus e platôs — comente na seção 6 quaisquer desvios entre a linha ideal e a real.
+<img width="1631" height="866" alt="image" src="https://github.com/user-attachments/assets/2c7e64bc-d2d9-463a-8924-89b5a6e3197d" />
+
+> **Nota:** Os burndown charts gerados pelo Jira apresentaram inconsistências visuais (linhas retas no eixo zero ou picos isolados) pois as tarefas foram migradas de status e vinculadas retroativamente, muitas vezes fora da janela exata de início/fim registrada formalmente na ferramenta. No entanto, o acompanhamento do progresso foi feito pela equipe e todas as tarefas planejadas para as sprints foram concluídas com sucesso.
 
 ---
 
@@ -141,8 +112,8 @@ xychart-beta
 
 **Houve transbordos pontuais**, tratados de forma controlada:
 
-- **Suporte de API ao mobile (US-W7)** foi originalmente planejado para a Sprint 1 (junto ao núcleo web), mas **transbordou para a Sprint 2**. Motivo: os modelos `TrechoKm` e `Abastecimento` só puderam ser finalizados quando o contrato de sincronização do app ficou estável. A decisão de mover foi consciente — evitou implementar uma API "às cegas" antes de o consumidor (mobile) existir.
-- **Testes E2E adicionais** (paginação, isolamento de tenant) foram refinados na fase de *Polish*, transbordando do fechamento de cada história para a fase final de cada feature.
+- **Suporte de API ao mobile (US-W7)** teve adaptações entre as Sprints 2 e 3. Motivo: os modelos `TrechoKm` e `Abastecimento` só puderam ser finalizados quando o contrato de sincronização do app ficou estável. A decisão de mover foi consciente — evitou implementar uma API "às cegas" antes de o consumidor (mobile) existir.
+- **Testes E2E adicionais** (paginação, isolamento de tenant) foram refinados na fase de *Polish* (Sprint 4), transbordando do fechamento de cada história para a fase final de cada feature.
 - **iOS** foi formalmente movido para fora do escopo v1 (Fase 2) já no planejamento, evitando transbordo de esforço sobre uma plataforma não prioritária.
 
 **Lição:** os transbordos ocorreram majoritariamente em **tarefas de integração entre plataformas**, onde a dependência entre web e mobile é maior. Antecipar os **contratos compartilhados** (`@fretagro/types`) reduziu, mas não eliminou, esse acoplamento temporal.
@@ -163,15 +134,15 @@ Definido nas specs `spec.md` no início de cada feature:
 
 | História | Planejado | Executado | Observação |
 |----------|:---------:|:---------:|-----------|
-| US-W1 Autenticação/Onboarding | ✅ | ✅ | — |
+| US-W1 Autenticação/Onboarding | ✅ | ✅ | Setup concluído nas primeiras sprints |
 | US-W2 Gestão da Frota | ✅ | ✅ | — |
 | US-W3 Registro de Fretes | ✅ | ✅ | — |
 | US-W4 Acerto Financeiro | ✅ | ✅ | Diferencial central, cálculo em centavos exato |
 | US-W5 Caixa da Frota | ✅ | ✅ | — |
 | US-W6 Dashboard/Relatórios | ✅ | ✅ | Exportação PDF + Excel |
-| US-W7 Suporte de API ao Mobile | ✅ | ✅ | Transbordou p/ Sprint 2 |
-| US-M1 Ativação/Login | ✅ | ✅ | — |
-| US-M2 Registrar Viagem | ✅ | ✅ | Modelo de trechos (vazio/carregado) |
+| US-W7 Suporte de API ao Mobile | ✅ | ✅ | Contratos firmados durante as integrações |
+| US-M1 Ativação/Login | ✅ | ✅ | Foco da Sprint 2 |
+| US-M2 Registrar Viagem | ✅ | ✅ | Foco da Sprint 2 |
 | US-M3 Registrar Despesas | ✅ | ✅ | — |
 | US-M4 Offline/Sync | ✅ | ✅ | Restrição central; last-write-wins |
 | US-M5 Histórico | ✅ | ✅ | — |
@@ -179,27 +150,26 @@ Definido nas specs `spec.md` no início de cada feature:
 | US-M7 Home | ✅ | ✅ | — |
 | US-M8 Perfil | ✅ | ✅ | — |
 
-### 7.3 Análise: o planejado foi executado?
-
-> **Sim — 100% do backlog planejado foi executado.** As 15 histórias e as 169 tarefas foram concluídas.
-
-O que **mudou entre o inicial e o final** não foi *o que* foi entregue, mas **detalhes de escopo refinados durante a execução** via `/clarify`:
-
-- **`valorBruto` da viagem tornou-se opcional** no app (o motorista pode não ter a Carta Frete na partida; o dono completa depois na web). Refinamento originado de um edge case identificado no `/clarify`.
-- O **modelo de trechos de km** (vazio → carregado → vazio) foi detalhado durante o `data-model` do mobile, mais rico do que o "km inicial/final" simples imaginado no início.
-- **iOS** foi explicitamente adiado para Fase 2 (não era escopo v1).
-
-Nenhum item planejado foi **cortado**; os ajustes foram **refinamentos de detalhe**, não remoções — o que evidencia a maturidade do planejamento Spec-Driven.
-
----
-
 ## 8. Ferramentas de Gestão
 
 | Ferramenta | Uso |
 |-----------|-----|
-| **Jira** | Backlog, sprints, quadro Kanban, burndown. *(Exporte prints/gráficos para enriquecer esta página.)* |
+| **Jira** | Backlog, sprints, quadro Kanban, burndown. |
 | **GitHub** | Repositório, branches por feature, Pull Requests, code review, Wiki. |
 | **Spec-Kit** | Especificação dirigida (`/specify`, `/plan`, `/tasks`, `/implement`, `/analyze`). |
-| **GitHub Projects** *(opcional)* | Alternativa/complemento ao Jira para acompanhamento. |
 
-> 🔧 **DICA da avaliação:** exporte figuras do Jira (roadmap, burndown, quadro de sprint, distribuição de tarefas) e insira-as nesta seção para enriquecer a documentação de gestão.
+Como o projeto já foi concluído e todas as sprints foram devidamente encerradas, o quadro ativo (board) do Jira foi limpo pela plataforma. Para evidenciar a gestão das tarefas, apresentamos abaixo o relatório geral do projeto contendo a tabela de itens de trabalho. 
+
+Este relatório comprova o rastreamento do escopo e evidencia que as histórias de usuário foram devidamente quebradas em atividades menores (subtasks) e concluídas ao longo do ciclo de desenvolvimento:
+
+<img width="1635" height="861" alt="image" src="https://github.com/user-attachments/assets/d573a728-5e90-40de-81a4-c17afc5da8f4" />
+
+<img width="1634" height="869" alt="image" src="https://github.com/user-attachments/assets/af6ff4d7-d4fd-4a90-8a77-22d575a07d0c" />
+
+<img width="1631" height="872" alt="image" src="https://github.com/user-attachments/assets/4c58b1a1-d25d-44f3-a849-5811804d5fb3" />
+
+<img width="1615" height="567" alt="image" src="https://github.com/user-attachments/assets/4be70554-932d-41cf-82d6-7116f9297804" />
+
+
+
+
