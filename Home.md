@@ -71,7 +71,7 @@ Em resumo: um problema **relevante para o usuário** combinado a um espaço téc
 
 | Tela | Print |
 |------|-------|
-| **Login / Cadastro** | `![Login](file:///Users/joaquim.cardoso/Desktop/Screenshot%202026-07-24%20at%2018.54.18.png)` |
+| **Login / Cadastro** | ![alt](file:///Users/joaquim.cardoso/Desktop/Screenshot%202026-07-24%20at%2018.54.18.png) |
 | **Dashboard** (KPIs, gráficos, alertas) | `![Dashboard](img/web-dashboard.png)` |
 | **Gestão da Frota** (caminhões e motoristas) | `![Frota](img/web-frota.png)` |
 | **Registro de Fretes** | `![Fretes](img/web-fretes.png)` |
